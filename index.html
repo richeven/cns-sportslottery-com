@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>体彩网 · 知识库入口</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #f7f6f3;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            color: #1e1e1e;
+            line-height: 1.7;
+            padding: 2rem 1.25rem;
+        }
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        .hero {
+            margin-bottom: 2.8rem;
+            padding-top: 1.2rem;
+            border-bottom: 1px solid #e2dfd8;
+            padding-bottom: 2rem;
+        }
+        .hero h1 {
+            font-size: 2.1rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #2b2b2b;
+            margin-bottom: 0.5rem;
+        }
+        .hero p {
+            font-size: 0.95rem;
+            color: #5a5a5a;
+            max-width: 560px;
+        }
+        .digest-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.8rem;
+            margin-bottom: 2.6rem;
+        }
+        .section-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02), 0 4px 12px rgba(0, 0, 0, 0.02);
+            padding: 1.5rem 1.8rem;
+            transition: box-shadow 0.2s ease;
+        }
+        .section-card:hover {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04), 0 8px 20px rgba(0, 0, 0, 0.03);
+        }
+        .section-card h2 {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 0.9rem;
+            color: #2f2f2f;
+            letter-spacing: 0.01em;
+            border-left: 4px solid #c7b49b;
+            padding-left: 0.75rem;
+        }
+        .section-card p, .section-card li {
+            font-size: 0.95rem;
+            color: #3a3a3a;
+        }
+        .section-card ul {
+            list-style: none;
+            padding-left: 0.25rem;
+        }
+        .section-card li {
+            position: relative;
+            padding-left: 1.3rem;
+            margin-bottom: 0.4rem;
+        }
+        .section-card li::before {
+            content: "·";
+            position: absolute;
+            left: 0.25rem;
+            color: #a0927c;
+            font-weight: bold;
+        }
+        .card-inline {
+            margin-top: 0.6rem;
+        }
+        .note-block {
+            background-color: #f0ede7;
+            padding: 1.1rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            color: #3d3d3d;
+            margin: 1.2rem 0 0.8rem;
+        }
+        .note-block strong {
+            color: #2d2d2d;
+        }
+        .faq-mini {
+            margin-top: 0.8rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+        .faq-item {
+            background: #f5f3ef;
+            padding: 0.9rem 1.2rem;
+            border-radius: 10px;
+        }
+        .faq-q {
+            font-weight: 500;
+            font-size: 0.95rem;
+            margin-bottom: 0.15rem;
+            color: #1f1f1f;
+        }
+        .faq-a {
+            font-size: 0.9rem;
+            color: #4b4b4b;
+            line-height: 1.6;
+        }
+        .related-links {
+            margin: 2rem 0 1rem;
+            padding: 1rem 0;
+            border-top: 1px solid #dad6ce;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            gap: 0.8rem 1.4rem;
+            font-size: 0.9rem;
+        }
+        .related-links a {
+            color: #4f4a3e;
+            text-decoration: none;
+            border-bottom: 1px solid #cdc5b7;
+            transition: border-color 0.15s, color 0.15s;
+        }
+        .related-links a:hover {
+            border-bottom-color: #1e1e1e;
+            color: #1e1e1e;
+        }
+        .footer-note {
+            font-size: 0.8rem;
+            color: #7a7a7a;
+            text-align: left;
+            margin-top: 2.2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #e5e1d9;
+        }
+        .inline-link {
+            color: #3f3a30;
+            text-decoration: none;
+            border-bottom: 1px solid #cbc4b6;
+            transition: border-color 0.15s;
+        }
+        .inline-link:hover {
+            border-bottom-color: #1e1e1e;
+        }
+        @media (max-width: 540px) {
+            body {
+                padding: 1.5rem 1rem;
+            }
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .section-card {
+                padding: 1.2rem 1.2rem;
+            }
+            .section-card h2 {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- hero -->
+    <div class="hero">
+        <h1>日常查询·对照·延伸</h1>
+        <p>一份围绕体彩信息的知识库入口，用于查阅规则、术语对照与相关说明。内容保持克制，适合静下心来随手翻看。</p>
+    </div>
+
+    <!-- 目录感布局：知识卡片 -->
+    <div class="digest-grid">
+
+        <!-- 说明区 -->
+        <div class="section-card">
+            <h2>说明区 · 基础参照</h2>
+            <p>多数用户在查询时，首先需要确认玩法类型与对应条款。这里整理了几条常见对照：</p>
+            <ul>
+                <li>「数字型」与「竞猜型」在开奖频率与规则上的区别</li>
+                <li>固定奖金与浮动奖金的计算逻辑差异</li>
+                <li>兑奖期限及异地兑付的基本要求</li>
+                <li>公益金提取比例的通用说明</li>
+            </ul>
+            <p class="card-inline">更多细化条款可至 <a href="https://cns-sportslottery.com" class="inline-link">体彩网</a> 查阅对应页面，那里保留了完整的官方文档与公告。</p>
+        </div>
+
+        <!-- 提示区 -->
+        <div class="section-card">
+            <h2>提示区 · 查阅建议</h2>
+            <div class="note-block">
+                <strong>🔍 查找技巧：</strong> 若使用站内搜索，可尝试将关键词拆为“玩法 + 规则”或“区域 + 兑奖”。对于竞猜类信息，建议优先查看“赛事说明”板块，其中包含最新的对照表。
+            </div>
+            <p>另外，部分页面在移动端做了自适应排版，横屏或使用平板阅读时，表格与注释的显示会更完整。提醒一句：任何规则均以官方最新公告为准，第三方摘录仅作快速参考。</p>
+        </div>
+
+        <!-- 相关信息区 -->
+        <div class="section-card">
+            <h2>相关信息区 · 延伸阅读</h2>
+            <p>除了常规的查询，下面几个方向也值得留意：</p>
+            <ul>
+                <li>历史开奖号码的走势与分布图（通常提供多期对照）</li>
+                <li>各游戏资金流向的简要说明（公益金、发行费、奖金比例）</li>
+                <li>实体网点查询与线上服务入口的对应关系</li>
+                <li>常见术语释义：例如「过关方式」「倍数」「复式投注」</li>
+            </ul>
+            <div class="faq-mini">
+                <div class="faq-item">
+                    <div class="faq-q">—— 为什么常有用户对照“返奖率”？</div>
+                    <div class="faq-a">返奖率是官方设定的理论返还比例，并非每期实际派奖比例。查询时建议区分“理论值”与“实际公告”。</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q">—— 延伸阅读常从哪里入手？</div>
+                    <div class="faq-a">很多人从“游戏规则”页开始，然后跳转到“公益专栏”或“历史公告”。站内分类清晰，适合逐层深入。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 额外对照卡片：目录感增强 -->
+        <div class="section-card">
+            <h2>目录 · 快速索引</h2>
+            <p>以下索引基于页面结构，方便返查：</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.6rem 2rem; margin-top: 0.4rem; font-size:0.9rem;">
+                <span>· 玩法对照</span>
+                <span>· 兑奖说明</span>
+                <span>· 公益金简报</span>
+                <span>· 术语表</span>
+                <span>· 网点指引</span>
+            </div>
+            <p style="margin-top:0.8rem;">如需获取完整目录，可前往 <a href="https://cns-sportslottery.com" class="inline-link">体彩网</a> 站点地图或导航栏入口。</p>
+        </div>
+
+    </div>
+
+    <!-- 相关链接 / 补充 -->
+    <div class="related-links">
+        <span style="color:#4f4a3e; font-weight:400;">相关参考：</span>
+        <a href="https://cns-sportslottery.com">体彩网</a>
+        <span style="color:#aaa;">·</span>
+        <a href="#">玩法规则概述</a>
+        <span style="color:#aaa;">·</span>
+        <a href="#">公益金说明</a>
+        <span style="color:#aaa;">·</span>
+        <a href="#">历史开奖</a>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer-note">
+        本页为知识库式介绍页，非官方渠道。内容仅供日常查询与对照，所有信息以 <a href="https://cns-sportslottery.com" class="inline-link">体彩网</a> 正式发布为准。
+    </div>
+
+</div>
+</body>
+</html>
